@@ -7,7 +7,7 @@
     <link rel="stylesheet" href="style/index.css">
     <link rel="stylesheet" href="style/header.css">
     <link rel="stylesheet" href="style/carrousel.css">
-    <link rel="preconnect" href="Tp-Interfeces-grupo53https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="shortcut icon" href="iconos/logo.png" type="image/x-icon">
     <link
@@ -47,10 +47,21 @@
         </div>
         <!-- /div derecha -->
         <div class="header-der">
-            <div class="header-cart"><img src="assets/carrito.png" alt="cart-compras"></div>
+            <div class="header-cart" role="button" tabindex="0" aria-label="Carrito">
+                <img src="assets/carrito.png" alt="cart-compras">
+                <span class="cart-badge">0</span>
+            </div>
             <div class="header-user"><img src="iconos/Groot.png" alt="user-logo"></div>
         </div>
     </header>
+    <div class="menu-overlay"></div>
+    <div class="cart-menu">
+        <h3 class="cart-titulo">Mi carrito</h3>
+        <p class="cart-vacio">Todavía no agregaste juegos.</p>
+        <p class="cart-mensaje">¡Gracias por tu compra! 🎮</p>
+        <ul class="cart-lista"></ul>
+        <button class="cart-comprar" type="button">Comprar</button>
+    </div>
     <div class="user-menu">
         <div class="categoria-menu">
             <div class="icon-categoria"><img src="iconos/icon-user-defoult.png" alt=""></div>
@@ -203,7 +214,7 @@
             <div class="bar-categoria"></div>
         </div>
         <div class="carousel-container">
-            <div class="left-arrow">
+            <div class="left-arrow" role="button" tabindex="0" aria-label="Anterior">
                 <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 1024 1024">
                     <path fill="white"
                         d="M104.704 338.752a64 64 0 0 1 90.496 0l316.8 316.8l316.8-316.8a64 64 0 0 1 90.496 90.496L557.248 791.296a64 64 0 0 1-90.496 0L104.704 429.248a64 64 0 0 1 0-90.496" />
@@ -211,47 +222,47 @@
             </div>
             <div class="carousel">
                 <div class="card-grande">
-                    <img class="card-imagen" src="assets/juegos/Ghost-TB.jpg" alt="Ghost-TB">
-                    <button id="btn-jugar">Jugar</button>
+                    <img class="card-imagen" src="assets/juegos/Ghost-TB.jpg" alt="Ghost of Tsushima" loading="lazy">
+                    <button class="btn-jugar">Jugar</button>
                     <div class="dest-grande-azul">Gratis</div>
                 </div>
                 <div class="card-grande">
-                    <img class="card-imagen" src="assets/juegos/maxresdefault (1).jpg" alt="Ghost-TB">
-                    <button id="btn-jugar">Jugar</button>
+                    <img class="card-imagen" src="assets/juegos/maxresdefault (1).jpg" alt="Marvel Avengers" loading="lazy">
+                    <button class="btn-jugar">Jugar</button>
                     <div class="dest-grande-azul">Gratis</div>
                 </div>
                 <div class="card-grande">
-                    <img class="card-imagen" src="assets/juegos/cuphead.jpg" alt="Ghost-TB">
-                    <button id="btn-jugar">Jugar</button>
+                    <img class="card-imagen" src="assets/juegos/cuphead.jpg" alt="Cuphead" loading="lazy">
+                    <button class="btn-jugar">Jugar</button>
                     <div class="dest-grande-azul">Gratis</div>
                 </div>
                 <div class="card-grande">
-                    <img class="card-imagen" src="assets/juegos/Grounded.jpg" alt="Ghost-TB">
-                    <button id="btn-jugar">Jugar</button>
+                    <img class="card-imagen" src="assets/juegos/Grounded.jpg" alt="Grounded" loading="lazy">
+                    <button class="btn-jugar">Jugar</button>
                     <div class="dest-grande-azul">Gratis</div>
                 </div>
                 <div class="card-grande">
-                    <img class="card-imagen" src="assets/juegos/gofofwar.jpg" alt="Ghost-TB">
-                    <button id="btn-jugar">Jugar</button>
+                    <img class="card-imagen" src="assets/juegos/gofofwar.jpg" alt="God of War" loading="lazy">
+                    <button class="btn-jugar">Jugar</button>
                     <div class="dest-grande-azul">Gratis</div>
                 </div>
                 <div class="card-grande">
-                    <img class="card-imagen" src="assets/juegos/R.jpg" alt="Ghost-TB">
-                    <button id="btn-jugar">Jugar</button>
+                    <img class="card-imagen" src="assets/juegos/R.jpg" alt="FC 24" loading="lazy">
+                    <button class="btn-jugar">Jugar</button>
                     <div class="dest-grande-azul">Gratis</div>
                 </div>
                 <div class="card-grande">
-                    <img class="card-imagen" src="assets/juegos/spider-man-2-.jpg" alt="Ghost-TB">
-                    <button id="btn-jugar">Jugar</button>
+                    <img class="card-imagen" src="assets/juegos/spider-man-2-.jpg" alt="Spider-Man 2" loading="lazy">
+                    <button class="btn-jugar">Jugar</button>
                     <div class="dest-grande-azul">Gratis</div>
                 </div>
                 <div class="card-grande">
-                    <img class="card-imagen" src="assets/juegos/super-mario-game.jpg" alt="Ghost-TB">
-                    <button id="btn-jugar">Jugar</button>
+                    <img class="card-imagen" src="assets/juegos/super-mario-game.jpg" alt="Super Mario" loading="lazy">
+                    <button class="btn-jugar">Jugar</button>
                     <div class="dest-grande-azul">Gratis</div>
                 </div>
             </div>
-            <div class="right-arrow">
+            <div class="right-arrow" role="button" tabindex="0" aria-label="Siguiente">
                 <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 1024 1024">
                     <path fill="white"
                         d="M104.704 338.752a64 64 0 0 1 90.496 0l316.8 316.8l316.8-316.8a64 64 0 0 1 90.496 90.496L557.248 791.296a64 64 0 0 1-90.496 0L104.704 429.248a64 64 0 0 1 0-90.496" />
@@ -263,7 +274,7 @@
             <div class="bar-categoria"></div>
         </div>
         <div class="carousel-container mini">
-            <div class="left-arrow">
+            <div class="left-arrow" role="button" tabindex="0" aria-label="Anterior">
                 <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 1024 1024">
                     <path fill="white"
                         d="M104.704 338.752a64 64 0 0 1 90.496 0l316.8 316.8l316.8-316.8a64 64 0 0 1 90.496 90.496L557.248 791.296a64 64 0 0 1-90.496 0L104.704 429.248a64 64 0 0 1 0-90.496" />
@@ -273,14 +284,14 @@
                 <div class="card">
                     <div class="img-container">
                         <div class="destacado">Gratis</div>
-                        <img class="card-imagen-mini" src="assets/juegos/Ghost-TB.jpg" alt="Ghost-TB">
+                        <img class="card-imagen-mini" src="assets/juegos/Ghost-TB.jpg" alt="Call of Duty Modern Warfare II" loading="lazy">
                     </div>
                     <div class="descripcion">
                         <h2>Call of duty moder warfare II</h2>
                         <div>
-                            <button id="btn-jugar-card">
+                            <button class="btn-jugar-card">
                                 <p>Jugar</p>
-                                <img id="img-play" src="iconos/boton-de-play.png">
+                                <img class="img-play" src="iconos/boton-de-play.png" alt="">
                             </button>
                         </div>
                     </div>
@@ -288,32 +299,32 @@
                 <div class="card">
                     <div class="img-container">
                         <div class="destacado">Gratis</div>
-                        <img class="card-imagen-mini" src="assets/juegos/4 en linea.jpg"" alt=" Ghost-TB">
+                        <img class="card-imagen-mini" src="assets/juegos/4 en linea.jpg" alt="4 en linea">
                     </div>
                     <div class="descripcion">
                         <h2>4 en linea</h2>
-                        <button id="btn-jugar-card">
+                        <a class="btn-jugar-card" href="game.html">
                             <p>Jugar</p>
-                            <a href="game.html"><img id="img-play" src="iconos/boton-de-play.png"></a>
-                        </button>
+                            <img class="img-play" src="iconos/boton-de-play.png" alt="">
+                        </a>
                     </div>
                 </div>
                 <div class="card">
                     <div class="img-container">
                         <div class="destacado">$25.000</div>
-                        <img class="card-imagen-mini" src="assets/juegos/super-mario-game.jpg" alt="Ghost-TB">
+                        <img class="card-imagen-mini" src="assets/juegos/super-mario-game.jpg" alt="Super Mario">
                     </div>
                     <div class="descripcion">
                         <h2>Super Mario</h2>
-                        <div id="contenedor-botones">
+                        <div class="contenedor-botones">
                             <button class="btn-agregar-card" type="button" style="display: flex;">
                                 <p>Agregar</p>
-                                <img id="img-play" src="iconos/carrito.png" alt="Carrito Agregar">
+                                <img class="img-play" src="iconos/carrito.png" alt="Carrito Agregar">
                             </button>
 
                             <button class="btn-quitar-card" style="display: none;">
                                 <p>Quitar</p>
-                                <img id="img-play" src="iconos/quitar-carrito.png">
+                                <img class="img-play" src="iconos/quitar-carrito.png">
                             </button>
                         </div>
                     </div>
@@ -322,19 +333,19 @@
                     <div class="img-container">
                         <div class="destacado">$50.000</div>
                         <img class="card-imagen-mini"
-                            src="assets/juegos/God-of-War-Ragnarok-Featured-image-9998438-850x491.jpg" alt="Ghost-TB">
+                            src="assets/juegos/God-of-War-Ragnarok-Featured-image-9998438-850x491.jpg" alt="God of War Ragnarok">
                     </div>
                     <div class="descripcion">
                         <h2>God of War Ragnarok</h2>
-                        <div id="contenedor-botones">
+                        <div class="contenedor-botones">
                             <button class="btn-agregar-card" type="button" style="display: flex;">
                                 <p>Agregar</p>
-                                <img id="img-play" src="iconos/carrito.png" alt="Carrito Agregar">
+                                <img class="img-play" src="iconos/carrito.png" alt="Carrito Agregar">
                             </button>
 
                             <button class="btn-quitar-card" style="display: none;">
                                 <p>Quitar</p>
-                                <img id="img-play" src="iconos/quitar-carrito.png">
+                                <img class="img-play" src="iconos/quitar-carrito.png">
                             </button>
                         </div>
                     </div>
@@ -342,58 +353,58 @@
                 <div class="card">
                     <div class="img-container">
                         <div class="destacado">Gratis</div>
-                        <img class="card-imagen-mini" src="assets/juegos/Grounded.jpg" alt="Ghost-TB">
+                        <img class="card-imagen-mini" src="assets/juegos/Grounded.jpg" alt="Grounded">
                     </div>
                     <div class="descripcion">
                         <h2>Grounded</h2>
-                        <button id="btn-jugar-card">
+                        <button class="btn-jugar-card">
                             <p>Jugar</p>
-                            <img id="img-play" src="iconos/boton-de-play.png">
+                            <img class="img-play" src="iconos/boton-de-play.png">
                         </button>
                     </div>
                 </div>
                 <div class="card">
                     <div class="img-container">
                         <div class="destacado">Gratis</div>
-                        <img class="card-imagen-mini" src="assets/juegos/maxresdefault (1).jpg" alt="Ghost-TB">
+                        <img class="card-imagen-mini" src="assets/juegos/maxresdefault (1).jpg" alt="Marvel Avengers">
                     </div>
                     <div class="descripcion">
                         <h2>Marvel Avengers</h2>
-                        <button id="btn-jugar-card">
+                        <button class="btn-jugar-card">
                             <p>Jugar</p>
-                            <img id="img-play" src="iconos/boton-de-play.png">
+                            <img class="img-play" src="iconos/boton-de-play.png">
                         </button>
                     </div>
                 </div>
                 <div class="card">
                     <div class="img-container">
                         <div class="destacado">Gratis</div>
-                        <img class="card-imagen-mini" src="assets/juegos/R.jpg" alt="Ghost-TB">
+                        <img class="card-imagen-mini" src="assets/juegos/R.jpg" alt="FC 24">
                     </div>
                     <div class="descripcion">
                         <h2>FC 24</h2>
-                        <button id="btn-jugar-card">
+                        <button class="btn-jugar-card">
                             <p>Jugar</p>
-                            <img id="img-play" src="iconos/boton-de-play.png">
+                            <img class="img-play" src="iconos/boton-de-play.png">
                         </button>
                     </div>
                 </div>
                 <div class="card">
                     <div class="img-container">
                         <div class="destacado">$10.000</div>
-                        <img class="card-imagen-mini" src="assets/juegos/cuphead.jpg" alt="Ghost-TB">
+                        <img class="card-imagen-mini" src="assets/juegos/cuphead.jpg" alt="Cuphead">
                     </div>
                     <div class="descripcion">
                         <h2>Cuphead</h2>
-                        <div id="contenedor-botones">
+                        <div class="contenedor-botones">
                             <button class="btn-agregar-card" type="button" style="display: flex;">
                                 <p>Agregar</p>
-                                <img id="img-play" src="iconos/carrito.png" alt="Carrito Agregar">
+                                <img class="img-play" src="iconos/carrito.png" alt="Carrito Agregar">
                             </button>
 
                             <button class="btn-quitar-card" style="display: none;">
                                 <p>Quitar</p>
-                                <img id="img-play" src="iconos/quitar-carrito.png">
+                                <img class="img-play" src="iconos/quitar-carrito.png">
                             </button>
                         </div>
                     </div>
@@ -401,19 +412,19 @@
                 <div class="card">
                     <div class="img-container">
                         <div class="destacado">$50.000</div>
-                        <img class="card-imagen-mini" src="assets/juegos/valorant-portada.jpg" alt="Ghost-TB">
+                        <img class="card-imagen-mini" src="assets/juegos/valorant-portada.jpg" alt="Valorant">
                     </div>
                     <div class="descripcion">
                         <h2>Valorant</h2>
-                        <div id="contenedor-botones">
+                        <div class="contenedor-botones">
                             <button class="btn-agregar-card" type="button" style="display: flex;">
                                 <p>Agregar</p>
-                                <img id="img-play" src="iconos/carrito.png" alt="Carrito Agregar">
+                                <img class="img-play" src="iconos/carrito.png" alt="Carrito Agregar">
                             </button>
 
                             <button class="btn-quitar-card" style="display: none;">
                                 <p>Quitar</p>
-                                <img id="img-play" src="iconos/quitar-carrito.png">
+                                <img class="img-play" src="iconos/quitar-carrito.png">
                             </button>
                         </div>
                     </div>
@@ -421,31 +432,147 @@
                 <div class="card">
                     <div class="img-container">
                         <div class="destacado">Gratis</div>
-                        <img class="card-imagen-mini" src="assets/juegos/gofofwar.jpg" alt="Ghost-TB">
+                        <img class="card-imagen-mini" src="assets/juegos/gofofwar.jpg" alt="God of War">
                     </div>
                     <div class="descripcion">
                         <h2>God of War</h2>
-                        <button id="btn-jugar-card">
+                        <button class="btn-jugar-card">
                             <p>Jugar</p>
-                            <img id="img-play" src="iconos/boton-de-play.png">
+                            <img class="img-play" src="iconos/boton-de-play.png">
                         </button>
                     </div>
                 </div>
                 <div class="card">
                     <div class="img-container">
                         <div class="destacado">Gratis</div>
-                        <img class="card-imagen-mini" src="assets/juegos/isaac.jpg" alt="Ghost-TB">
+                        <img class="card-imagen-mini" src="assets/juegos/isaac.jpg" alt="The Binding of Isaac Rebirth">
                     </div>
                     <div class="descripcion">
                         <h2>The Binding of Isaac rebirth </h2>
-                        <button id="btn-jugar-card">
+                        <button class="btn-jugar-card">
                             <p>Jugar</p>
-                            <img id="img-play" src="iconos/boton-de-play.png">
+                            <img class="img-play" src="iconos/boton-de-play.png">
                         </button>
                     </div>
                 </div>
             </div>
-            <div class="right-arrow">
+            <div class="right-arrow" role="button" tabindex="0" aria-label="Siguiente">
+                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 1024 1024">
+                    <path fill="white"
+                        d="M104.704 338.752a64 64 0 0 1 90.496 0l316.8 316.8l316.8-316.8a64 64 0 0 1 90.496 90.496L557.248 791.296a64 64 0 0 1-90.496 0L104.704 429.248a64 64 0 0 1 0-90.496" />
+                </svg>
+            </div>
+        </div>
+        <div class="div-categoria">
+            <h1 class="h1-categoria">Recomendados para ti</h1>
+            <div class="bar-categoria"></div>
+        </div>
+        <div class="carousel-container mini infinite">
+            <div class="left-arrow" role="button" tabindex="0" aria-label="Anterior">
+                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 1024 1024">
+                    <path fill="white"
+                        d="M104.704 338.752a64 64 0 0 1 90.496 0l316.8 316.8l316.8-316.8a64 64 0 0 1 90.496 90.496L557.248 791.296a64 64 0 0 1-90.496 0L104.704 429.248a64 64 0 0 1 0-90.496" />
+                </svg>
+            </div>
+            <div class="carousel">
+                <div class="card">
+                    <div class="img-container">
+                        <div class="destacado">$50.000</div>
+                        <img class="card-imagen-mini" src="assets/juegos/valorant-portada.jpg" alt="Valorant" loading="lazy">
+                    </div>
+                    <div class="descripcion">
+                        <h2>Valorant</h2>
+                        <div class="contenedor-botones">
+                            <button class="btn-agregar-card" type="button" style="display: flex;">
+                                <p>Agregar</p>
+                                <img class="img-play" src="iconos/carrito.png" alt="Carrito Agregar">
+                            </button>
+                            <button class="btn-quitar-card" style="display: none;">
+                                <p>Quitar</p>
+                                <img class="img-play" src="iconos/quitar-carrito.png" alt="">
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="img-container">
+                        <div class="destacado">Gratis</div>
+                        <img class="card-imagen-mini" src="assets/juegos/isaac.jpg" alt="The Binding of Isaac Rebirth" loading="lazy">
+                    </div>
+                    <div class="descripcion">
+                        <h2>The Binding of Isaac Rebirth</h2>
+                        <button class="btn-jugar-card">
+                            <p>Jugar</p>
+                            <img class="img-play" src="iconos/boton-de-play.png" alt="">
+                        </button>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="img-container">
+                        <div class="destacado">$25.000</div>
+                        <img class="card-imagen-mini" src="assets/juegos/super-mario-game.jpg" alt="Super Mario" loading="lazy">
+                    </div>
+                    <div class="descripcion">
+                        <h2>Super Mario</h2>
+                        <div class="contenedor-botones">
+                            <button class="btn-agregar-card" type="button" style="display: flex;">
+                                <p>Agregar</p>
+                                <img class="img-play" src="iconos/carrito.png" alt="Carrito Agregar">
+                            </button>
+                            <button class="btn-quitar-card" style="display: none;">
+                                <p>Quitar</p>
+                                <img class="img-play" src="iconos/quitar-carrito.png" alt="">
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="img-container">
+                        <div class="destacado">Gratis</div>
+                        <img class="card-imagen-mini" src="assets/juegos/spider-man-2-.jpg" alt="Spider-Man 2" loading="lazy">
+                    </div>
+                    <div class="descripcion">
+                        <h2>Spider-Man 2</h2>
+                        <button class="btn-jugar-card">
+                            <p>Jugar</p>
+                            <img class="img-play" src="iconos/boton-de-play.png" alt="">
+                        </button>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="img-container">
+                        <div class="destacado">$50.000</div>
+                        <img class="card-imagen-mini" src="assets/juegos/God-of-War-Ragnarok-Featured-image-9998438-850x491.jpg" alt="God of War Ragnarok" loading="lazy">
+                    </div>
+                    <div class="descripcion">
+                        <h2>God of War Ragnarok</h2>
+                        <div class="contenedor-botones">
+                            <button class="btn-agregar-card" type="button" style="display: flex;">
+                                <p>Agregar</p>
+                                <img class="img-play" src="iconos/carrito.png" alt="Carrito Agregar">
+                            </button>
+                            <button class="btn-quitar-card" style="display: none;">
+                                <p>Quitar</p>
+                                <img class="img-play" src="iconos/quitar-carrito.png" alt="">
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="img-container">
+                        <div class="destacado">Gratis</div>
+                        <img class="card-imagen-mini" src="assets/juegos/Ghost-TB.jpg" alt="Ghost of Tsushima" loading="lazy">
+                    </div>
+                    <div class="descripcion">
+                        <h2>Ghost of Tsushima</h2>
+                        <button class="btn-jugar-card">
+                            <p>Jugar</p>
+                            <img class="img-play" src="iconos/boton-de-play.png" alt="">
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="right-arrow" role="button" tabindex="0" aria-label="Siguiente">
                 <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 1024 1024">
                     <path fill="white"
                         d="M104.704 338.752a64 64 0 0 1 90.496 0l316.8 316.8l316.8-316.8a64 64 0 0 1 90.496 90.496L557.248 791.296a64 64 0 0 1-90.496 0L104.704 429.248a64 64 0 0 1 0-90.496" />
@@ -564,16 +691,16 @@
                 <img src="iconos/stanlee 1.png" alt="Stan Lee" class="stanlee">
                 <div class="iconos-redes">
                     <a href="https://www.instagram.com" target="">
-                        <img src="/Entrega-02/iconos/logoIG.png" alt="">
+                        <img src="iconos/logoIG.png" alt="">
                     </a>
                     <a href="https://www.facebook.com" target="">
-                        <img src="/Entrega-02/iconos/logoFB.png" alt="">
+                        <img src="iconos/logoFB.png" alt="">
                     </a>
                     <a href="https://www.x.com" target="">
                         <img src="iconos/logoX.png" alt="">
                     </a>
                 </div>
-                <img src="/Entrega-02/iconos/Marvel_logo.png" alt="" class="marvel">
+                <img src="iconos/Marvel_logo.png" alt="" class="marvel">
             </div>
         </div>
     </footer>
